@@ -1,3 +1,7 @@
 User-agent: *
-Allow: /
-Sitemap: https://YOUR-PUBLISHED-DOMAIN/sitemap.xml
+Allow: /demostore-tracking-practice/
+Disallow: /demostore-tracking-practice/cart.html
+Disallow: /demostore-tracking-practice/checkout.html
+Disallow: /demostore-tracking-practice/thank-you.html
+
+Sitemap: https://ramchandco.github.io/demostore-tracking-practice/sitemap.xml
