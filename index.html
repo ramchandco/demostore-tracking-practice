@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DemoStore | Tracking Practice Ecommerce</title>
+<meta name="description" content="A demo ecommerce store for practicing GA4, Google Tag Manager, DataLayer and conversion tracking.">
+<link rel="stylesheet" href="styles.css">
+<script>window.dataLayer=window.dataLayer||[];window.dataLayer.push({page_type:"home",site_type:"demo_ecommerce",currency:"INR"});</script>
+<!-- Add your GTM container snippet here, immediately after dataLayer initialization. -->
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">Demo<span>Store</span></a><nav><a href="index.html">Home</a><a href="#products">Shop</a><a href="contact.html">Contact</a><a href="blog.html">Blog</a></nav><a class="cart-link" href="cart.html">Cart <b id="cart-count">0</b></a></header>
+<main>
+<section class="hero"><div><p class="eyebrow">THE ANALYTICS PLAYGROUND</p><h1>Shop, click, add to cart.<br><em>Track every step.</em></h1><p>A realistic demo store built to practice ecommerce and lead-generation measurement.</p><a class="btn" href="#products" data-cta="hero_shop_now">Shop products</a></div><div class="hero-art"><div class="orb"></div><div class="hero-card"><span>DEMO DROP</span><strong>Every action<br>is measurable.</strong><small>GA4 · GTM · DataLayer</small></div></div></section>
+<section class="trust-row"><span>FREE DEMO STORE</span><span>10 SAMPLE PRODUCTS</span><span>MOCK CHECKOUT</span><span>NO REAL PAYMENTS</span></section>
+<section id="products" class="section"><div class="section-head"><div><p class="eyebrow">CURATED FOR PRACTICE</p><h2>Featured products</h2></div><input id="product-search" type="search" placeholder="Search products..." aria-label="Search products"></div><div id="product-grid" class="product-grid"></div></section>
+<section class="newsletter"><div><p class="eyebrow">STAY IN THE LOOP</p><h2>Get demo updates</h2><p>Test newsletter signup and lead event tracking.</p></div><form id="newsletter-form"><input type="email" name="email" placeholder="Email address" required><button class="btn" type="submit">Subscribe</button></form></section>
+</main><footer><a class="brand" href="index.html">Demo<span>Store</span></a><p>Practice project only. No real products or payments.</p><div><a href="contact.html">Contact</a><a href="about.html">About</a></div></footer>
+<script src="app.js"></script>
+</body></html>
