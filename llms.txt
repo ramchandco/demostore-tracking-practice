@@ -1,0 +1,18 @@
+# DemoStore: GTM + DataLayer + GA4 Practice Website
+
+> A static e-commerce and lead-generation demo store hosted on GitHub Pages for practicing Google Tag Manager (GTM), dataLayer events, Google Analytics 4 (GA4) tracking, conversion funnels, and technical SEO.
+
+## Key Pages
+- [Home](https://ramchandco.github.io/demostore-tracking-practice/index.html): Demo store landing page and featured items.
+- [Product](https://ramchandco.github.io/demostore-tracking-practice/product.html): Product detail view and add-to-cart interaction flow.
+- [Cart](https://ramchandco.github.io/demostore-tracking-practice/cart.html): Shopping cart summary and item quantity/checkout flow.
+- [Checkout](https://ramchandco.github.io/demostore-tracking-practice/checkout.html): Demo checkout step for funnel and conversion tracking.
+- [Thank You](https://ramchandco.github.io/demostore-tracking-practice/thank-you.html): Order confirmation page for purchase/conversion testing.
+- [Blog](https://ramchandco.github.io/demostore-tracking-practice/blog.html): Demo blog index page.
+- [Blog Post](https://ramchandco.github.io/demostore-tracking-practice/blog-post.html): Sample article page for content and engagement tracking.
+- [About](https://ramchandco.github.io/demostore-tracking-practice/about.html): Store background and demo overview.
+- [Contact](https://ramchandco.github.io/demostore-tracking-practice/contact.html): Contact/lead form page for form submission tracking.
+
+## Technical & SEO Resources
+- [XML Sitemap](https://ramchandco.github.io/demostore-tracking-practice/sitemap.xml)
+- [Robots Rules](https://ramchandco.github.io/demostore-tracking-practice/robots.txt)
